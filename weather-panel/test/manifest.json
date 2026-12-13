@@ -1,13 +1,13 @@
 {
   "name": "Weather Panel",
-  "version": "2026.12.14.0010",
+  "version": "2026.12.14.0038",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "weather-panel-2026.12.14.0010.ota.bin",
-        "md5": "7e1b24472e99dade2fe993cd058cb930",
-        "summary": "Weather panel 2026.12.14.0010"
+        "path": "weather-panel-2026.12.14.0038.ota.bin",
+        "md5": "e7b17db494c3116a189ce5ebd75ae7a4",
+        "summary": "Weather panel 2026.12.14.0038"
       }
     }
   ]
